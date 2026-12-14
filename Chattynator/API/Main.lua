@@ -5,6 +5,15 @@ Chattynator = {
   API = {},
 }
 
+-- Core/Compat.lua кладёт хелпер на приватную таблицу аддона, а этот файл создаёт
+-- новую глобальную Chattynator. Переносим ссылку, иначе API/Modifiers.lua падает
+-- на "attempt to call field 'ContinueOnAddOnLoaded' (a nil value)".
+Chattynator.ContinueOnAddOnLoaded = addonTable.ContinueOnAddOnLoaded
+  or (type(EventUtil) == "table" and EventUtil.ContinueOnAddOnLoaded)
+  or function(_, fn)
+    if type(fn) == "function" then fn() end
+  end
+
 function Chattynator.API.GetHyperlinkHandler()
   return ChattynatorHyperlinkHandler
 end

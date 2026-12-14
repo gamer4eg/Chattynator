@@ -1,6 +1,6 @@
 ## Interface: 70300
 ## Title: Chattynator
-## Version: v2.0.0
+## Version: v2.0.1
 ## Author: plusmouse
 ## SavedVariables: CHATTYNATOR_CONFIG, CHATTYNATOR_MESSAGE_LOG
 ## SavedVariablesPerCharacter: CHATTYNATOR_CURRENT_PROFILE, CHATTYNATOR_COMMAND_HISTORY

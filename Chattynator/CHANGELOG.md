@@ -1,5 +1,14 @@
 # Chattynator
 
+## v2.0.1 (2026-12-14)
+
+- Fix загрузки: `API/Modifiers.lua:7` падал с `attempt to call field 'ContinueOnAddOnLoaded'
+  (a nil value)`. `Core/Compat.lua` кладёт хелпер на приватную таблицу аддона, а `API/Main.lua`
+  создаёт новую глобальную `Chattynator` — хелпер теперь переносится в неё.
+- Полная проверка кода: 41 файл, 13 113 строк, синтаксис чистый, файлов вне `.toc` нет.
+  Вызовы отсутствующих в 7.3.5 имён (`C_AddOns`, `Enum`, `C_ChatInfo`, `C_Texture`,
+  `GetNumRaidMembers`) закрыты шимами `Compat.lua` или проверками на `nil`.
+
 ## v2.0.0 (2026-12-11)
 
 Порт для WoW 7.3.5 (Legion, `Interface: 70300`), ruRU.

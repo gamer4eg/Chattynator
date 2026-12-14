@@ -5,7 +5,9 @@
 настройка отображения сообщений.
 
 - Клиент, под который собран аддон: 7.3.5 (Tauri, `Interface: 70300`), ruRU.
-- Версия в TOC: 2.0.0. Основа — [Chattynator-Ascension](https://github.com/srhinos/Chattynator-Ascension).
+- Версия в TOC: 2.0.1. Основа — [Chattynator-Ascension](https://github.com/srhinos/Chattynator-Ascension).
+- 2.0.1: исправлено падение `API/Modifiers.lua:7` (`ContinueOnAddOnLoaded` = nil) — хелпер
+  из `Core/Compat.lua` переносится в глобальную таблицу `Chattynator`. Проверено в бою-клиенте.
 - Автор оригинала: plusmouse. Порт и доработка: Hydrogenn, Gemini (AI), Buffy (AI).
 
 ## Что это даёт
